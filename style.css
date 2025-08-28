@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    align-items: center ;
+    background-color: #f0f0f0;
+    margin: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+h1 {
+    height: auto;
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  
+}
+div.calculadora {
+    background-color: #baaeae;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+select.operation {
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    
+}   
+input.input-number {
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: calc(100% - 22px);
+    color: black;
+}
+button{
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: orange ;
+    color: black;
+    cursor: pointer;
+}
+
+p.resultado {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+    margin-top: 10px;
+    background-color: green;
+    padding: 60px;
+    border-radius: 8px;
+}
+h2 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
